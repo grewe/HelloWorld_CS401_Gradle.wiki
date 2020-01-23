@@ -4,4 +4,6 @@ The HelloWOrld_CS401_Gradle project is a simple "Hello World" Java application d
 ## Team
 Scrum Master - Prof. Lynne Grewe
 
+![image](https://user-images.githubusercontent.com/11790686/72947049-a4765180-3d35-11ea-9582-f1ed8fcfe557.png)
+
 
