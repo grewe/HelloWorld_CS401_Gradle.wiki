@@ -21,4 +21,3 @@ If you want to brainstorm a potential new feature, then the Snowplow Google Grou
 
 HelloWorld_CS401_Gradle Team
 
-Home | Project&Team | Tools | Docs | Copyright © 2020-2030 CS401 Team, CSUEB
