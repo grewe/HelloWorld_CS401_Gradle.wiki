@@ -10,8 +10,9 @@ Scrum Master - Prof. Lynne Grewe
 ## Future App Development
 
 ### mindmap
-![](https://www.lucidchart.com/publicSegments/view/c96d14e0-89d9-470a-a71d-65928826d0b8/image.jpeg)
+![image](https://www.lucidchart.com/publicSegments/view/c96d14e0-89d9-470a-a71d-65928826d0b8/image.jpeg)
 
 
-### business model canvas
-https://www.lucidchart.com/publicSegments/view/91dff42d-0673-4a25-be98-8c3c6cc710f6/image.jpeg
+
+## business model canvas
+![](https://www.lucidchart.com/publicSegments/view/f372dd2b-04ff-4c91-b2f2-c114b1c71cb5/image.jpeg)
